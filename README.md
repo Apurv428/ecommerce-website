@@ -9,7 +9,7 @@ A full-stack **E-commerce application** using **Spring Boot** (Java) for the bac
 ## 📁 Project Structure
 
 ```
-SpringBoot-Reactjs-Ecommerce-main/
+ecommerce-website/
 ├── Ecommerce-Backend/       # Spring Boot REST API backend
 ├── Ecommerce-Frontend/      # React + Vite frontend application
 ```
